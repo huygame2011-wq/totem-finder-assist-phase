@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "totemfinder",
-  "version": "${version}",
+  "version": "0.1.0",
   "name": "Totem Finder Assist",
-  "description": "Highlight cac slot chua Totem of Undying trong Inventory (chi doc, khong tu dong thao tac).",
-  "authors": [],
-  "license": "All-Rights-Reserved",
   "environment": "client",
   "entrypoints": {
     "client": [
@@ -13,9 +10,7 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.19.1",
-    "minecraft": "26.1.2",
-    "java": ">=25",
+    "fabricloader": ">=0.16.0",
     "fabric-api": "*"
   }
 }
