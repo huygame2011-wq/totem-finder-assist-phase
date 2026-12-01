@@ -24,7 +24,10 @@ public class TotemFinderClient implements ClientModInitializer {
                 wasKeyDown = isDown;
             }
 
-            if (!ModState.enabled) return;
+            if (!ModState.enabled) {
+                return;
+            }
+
             moveCursorToTotem(client);
         });
     }
