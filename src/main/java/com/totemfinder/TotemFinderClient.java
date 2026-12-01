@@ -10,6 +10,7 @@ public class TotemFinderClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        ModKeyBindings.register();
         LOGGER.info("Totem Finder Assist V2 da khoi tao");
     }
 }
