@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "totemfinder",
-  "version": "0.1.0",
+  "version": "${version}",
   "name": "Totem Finder Assist",
+  "description": "Moves cursor to Totem of Undying in inventory/container.",
   "environment": "client",
   "entrypoints": {
     "client": [
